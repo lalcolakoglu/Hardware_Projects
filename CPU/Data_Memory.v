@@ -10,7 +10,7 @@ module Data_Memory(
 );
 reg [31:0] memory [0:255];
 
-assign read_data=read? memory[address[9:2]]: 32'b0;;
+assign read_data=read? memory[address[9:2]]: 32'b0;
 always@(posedge clock) begin
    
     if(write)

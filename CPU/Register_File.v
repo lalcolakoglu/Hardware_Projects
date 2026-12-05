@@ -16,7 +16,7 @@ integer i;
 always @(posedge clock) begin
     
     if (reset) begin
-        for(i=0; i<32;i++)
+        for(i=0; i<32;i=i+1)
             registers[i]<=32'b0;
     end
     else if (RegWrite)

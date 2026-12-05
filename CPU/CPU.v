@@ -1,6 +1,7 @@
 module CPU(
     input clock,
-    input reset
+    input reset,
+	output [7:0] leds
 );
 wire [31:0] PC;
 wire Branch;
@@ -9,6 +10,7 @@ wire PCSrc;
 assign PCSrc = Branch & zero;
 wire [31:0] next_PC;
 assign next_PC = PCSrc ? branch_target : PC_Plus_4;
+assign leds= result[7:0];
 Program_Counter pc(
     .reset(reset),
     .clock(clock),
