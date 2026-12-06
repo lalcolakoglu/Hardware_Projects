@@ -10,3 +10,17 @@
 
 # macOS
 .DS_Store
+
+#quartus
+*.rpt
+*.chg
+*.smsg
+*.summary
+*.jdi
+*.pin
+*.qws
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
