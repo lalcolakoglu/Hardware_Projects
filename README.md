@@ -84,8 +84,7 @@ This contains my digital design projects written in Verilog.
 - Supported R-type instructions: ADD, SUB, AND, OR
 - LW and BEQ control
 
-### CPU
-- Single-cycle MIPS CPU
+### Single-cycle MIPS CPU
 - Program Counter (PC)
 - Instruction Memory
 - Instruction Field Extraction
@@ -98,6 +97,36 @@ This contains my digital design projects written in Verilog.
 - Branch instruction: BEQ
 - PC + 4 and branch target calculation
 - CPU datapath and integration testbench
+- Functional Simulation using Icarus Verilog
+
+## Future Projects
+
+### Pipelined MIPS CPU 
+- Five-stage pipeline: IF, ID, EX, MEM, WB
+- Pipeline registers
+- Data hazard detection
+- Forwarding and stalling
+- Control hazard handling
+
+### SystemVerilog RTL Projects 
+- SystemVerilog fundamentals
+- Advanced testbenches
+- Assertions
+- Parameterized hardware modules
+
+### ASIC-Oriented RTL Design 
+- Synthesis constraints
+- Static Timing Analysis (STA)
+- Area optimization
+- Power optimization
+- RTL design practices
+
+### Advanced Digital Hardware 
+- UART controller
+- SPI controller
+- Cache design
+- CPU control unit development
+- RISC-V processor
 
 ## Tools
 - Verilog
