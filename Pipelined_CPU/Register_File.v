@@ -1,0 +1,24 @@
+module Register_File(
+    input clock,
+    input reset,
+    input [4:0]read_register1,
+    input [4:0]read_register2,
+    input [4:0]write_register,
+    input [31:0]write_data,
+    output [31:0] read_data1,
+    output [31:0] read_data2,
+    input RegWrite
+);
+reg [31:0] registers [0:31];
+always @(posedge clock) begin
+    if (reset)begin
+        for(integer i=0;i<32;i=i+1)
+            registers[i]<=32'b0;
+    end
+    
+    else if(RegWrite && write_register!=5'b0)
+        registers[write_register]<=write_data; 
+end
+assign read_data1=registers[read_register1];
+assign read_data2=registers[read_register2];
+endmodule
